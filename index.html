@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veyra One — Light in motion</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="vendor/three.min.js" defer></script><script src="js/main.js" defer></script><script src="js/silicon.js" defer></script>
+</head>
+<body>
+  <div id="intro-sequence" aria-hidden="true">
+    <div class="intro-mark"><span>VEYRA</span><small>ONE / LIGHT IN MOTION</small></div>
+    <div class="intro-beam"></div>
+  </div>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header>
+    <a class="brand" href="#home">VEYRA<span>®</span></a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#design">Design</a><a href="#camera">Camera</a><a href="#display">Display</a><a href="#performance">Performance</a><a href="#specs">Specs</a>
+    </nav>
+    <a class="nav-cta" href="#discover">Explore One ↗</a>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i> Introducing Veyra One</p>
+        <h1>Light in<br><em>motion.</em></h1>
+        <p class="intro">A new perspective on the flagship smartphone. Designed to capture every detail.</p>
+        <a class="button" href="#design">Discover the design <b>↗</b></a>
+      </div>
+      <div class="stage">
+        <div class="orbit"></div>
+        <img class="phone hero-render" src="assets/phone-transparent.png" alt="Veyra One studio render in Twilight Violet with three rear cameras">
+        <button class="view3d" id="open3d">↻ View in 3D</button><span class="stage-label">VEYRA ONE / 01</span>
+      </div>
+    </section>
+    <section class="product-story" id="experience" aria-label="Veyra One product experience">
+      <div class="story-pin">
+        <div class="story-halo" aria-hidden="true"></div>
+        <div class="story-art" aria-hidden="true">
+          <img class="story-phone" src="assets/phone-transparent.png" alt="">
+          <div class="story-macro">
+            <svg viewBox="70 45 100 100" xmlns="http://www.w3.org/2000/svg">
+              <image href="assets/phone-transparent.png" x="0" y="0" width="320" height="411.43"/>
+            </svg>
+          </div>
+        </div>
+        <div class="story-copy">
+          <div class="story-chapter active"><p class="eyebrow">The Veyra experience / 01</p><h2>Precision in every curve.</h2><p>A sculpted glass back meets a polished metal frame.</p></div>
+          <div class="story-chapter"><p class="eyebrow">The Veyra experience / 02</p><h2>Light, captured.</h2><p>Three carefully arranged lenses bring the camera system into focus.</p></div>
+          <div class="story-chapter"><p class="eyebrow">The Veyra experience / 03</p><h2>Made to explore.</h2><p>Discover every angle in the interactive 3D studio.</p><a class="button" href="#home">Explore the phone ↑</a></div>
+        </div>
+        <div class="story-track" aria-hidden="true"><span></span></div>
+        <div class="story-index" aria-hidden="true">01 / 03</div>
+        <div class="story-hint">Scroll to explore ↓</div>
+      </div>
+    </section>
+    <section class="design-story" id="design"><div class="design-pin">
+      <div class="design-copy" inert><p class="eyebrow">01 / Design</p><h2>Choose your finish.</h2><p>Explore three tones inspired by the changing sky.</p>
+        <div class="swatches" aria-label="Phone finish">
+          <button data-color="violet" aria-label="Twilight violet" aria-pressed="true"></button>
+          <button data-color="silver" aria-label="Lunar silver" aria-pressed="false"></button>
+          <button data-color="teal" aria-label="Deep teal" aria-pressed="false"></button>
+        </div>
+        <p id="finish" aria-live="polite">Twilight violet</p>
+      </div>
+      <div class="mini-stage"><img class="phone studio-finish" src="assets/phone-transparent.png" alt="Phone finish preview"></div>
+    </div></section>
+    <section class="camera-story" id="camera" aria-label="Veyra camera experience">
+      <div class="camera-pin" data-active-lens="wide">
+        <div class="camera-product">
+          <img class="camera-fallback" src="assets/phone-transparent.png" alt="">
+
+        </div>
+        <div class="lens-map" aria-hidden="true">
+          <svg class="lens-lines"><line data-line="main"/><line data-line="wide"/><line data-line="tele"/></svg>
+          <div class="lens-tag tag-main">50 MP <strong>Main camera</strong></div>
+          <div class="lens-tag tag-wide">12 MP <strong>Ultra-wide camera</strong></div>
+          <div class="lens-tag tag-tele">10 MP <strong>Telephoto camera</strong></div>
+        </div>
+        <div class="camera-reveal" inert>
+          <p class="eyebrow">02 / Camera</p><h2>See beyond the frame.</h2>
+          <div class="camera-sample" id="camera-sample">
+            <img src="assets/alpine-camera.png" alt="Alpine lake and mountains at sunrise, simulated camera sample">
+            <span class="sample-badge" id="lens-badge">0.5× / Ultra-wide</span><span class="capture-label" id="capture-label">Simulated capture · Ultra-wide camera</span>
+          </div>
+          <div class="lens-controls" aria-label="Camera lens">
+            <button data-lens="wide" aria-pressed="true">0.5×</button>
+            <button data-lens="main" aria-pressed="false">1×</button>
+            <button data-lens="tele" aria-pressed="false">3×</button>
+          </div>
+          <p id="lens-description" role="status">Ultra-wide · 12 MP · Expansive landscapes</p>
+          <small>Simulated framing using one generated sample image.</small>
+        </div>
+      </div>
+    </section>
+    <section class="display-story" id="display"><div class="display-pin">
+      <div class="display-copy" inert>
+        <p class="eyebrow">03 / Display</p><h2>Every pixel alive.</h2>
+        <p>Explore the 6.7-inch OLED display with three animated wallpapers.</p>
+        <div class="wall-controls" aria-label="Wallpaper theme">
+          <button data-wall="aurora" aria-pressed="true">Aurora</button>
+          <button data-wall="ocean" aria-pressed="false">Ocean</button>
+          <button data-wall="sunset" aria-pressed="false">Sunset</button>
+        </div>
+      </div>
+      <div class="display-stage" data-theme="aurora" aria-label="Animated phone display preview">
+        <div class="display-phone"><div class="wallpaper"><span class="display-clock">09:41</span></div></div>
+      </div>
+    </div></section>
+    <section class="silicon-story" id="silicon" aria-label="Veyra V1 processor reveal">
+      <div class="silicon-pin">
+        <canvas id="board-canvas" aria-hidden="true"></canvas>
+        <div class="silicon-copy">
+          <p class="eyebrow">Inside Veyra / V1 silicon</p>
+          <h2>Power connects.</h2>
+          <p class="silicon-caption">Watch the processor settle into the board and power up its circuits.</p>
+          <div class="silicon-specs">
+            <div><strong>3.4 GHz</strong><span>Peak clock</span></div>
+            <div><strong>8 cores</strong><span>CPU architecture</span></div>
+            <div><strong>4 nm</strong><span>Concept process</span></div>
+          </div>
+          <small>Concept specifications</small>
+        </div>
+        <div class="silicon-progress"><span></span></div>
+        <div class="silicon-status" aria-live="off">01 / Chip assembly</div>
+      </div>
+    </section>
+    <section class="panel feature-section performance-feature" id="performance">
+      <p class="eyebrow">04 / Performance</p><h2>Power in motion.</h2>
+      <div class="performance-grid">
+        <div class="performance-card">
+          <div class="chip-scene" aria-hidden="true"><div class="chip">V1</div></div>
+          <h3>Veyra V1</h3><p>Concept flagship processor for multitasking and graphics.</p>
+        </div>
+        <div class="performance-card">
+          <div class="battery-scene" aria-hidden="true"><div class="battery-fill"></div></div>
+          <h3>5,000 mAh</h3><p>Battery capacity with 65 W wired charging.</p>
+          <div class="charge-meter" aria-label="Battery charge level"><span id="charge-percent">0%</span></div>
+          <p id="charge-status" role="status">Scroll to charge the battery.</p>
+        </div>
+      </div>
+    </section>
+    <section class="panel" id="specs">
+      <p class="eyebrow">05 / Specifications</p><h2>Meet Veyra One.</h2>
+      <dl class="spec-grid">
+        <div><dt>Display</dt><dd>6.7-inch OLED · 120 Hz</dd></div>
+        <div><dt>Resolution</dt><dd> 1440 × 3200 pixels</dd></div>
+        <div><dt>Processor</dt><dd>Veyra V1 concept chipset</dd></div>
+        <div><dt>Memory</dt><dd>12 GB RAM</dd></div>
+        <div><dt>Storage</dt><dd>256 GB / 512 GB</dd></div>
+        <div><dt>Battery</dt><dd>5,000 mAh · 65 W wired</dd></div>
+        <div><dt>Rear cameras</dt><dd>50 MP main · 12 MP ultra-wide · 10 MP telephoto</dd></div>
+        <div><dt>Front camera</dt><dd>32 MP</dd></div>
+        <div><dt>Connectivity</dt><dd>5G · Wi-Fi 7 · Bluetooth</dd></div>
+        <div><dt>Materials</dt><dd>Metal frame · glass back</dd></div>
+      </dl>
+    </section>
+    <section class="panel" id="discover">
+      <p class="eyebrow">06 / Launch edition</p><h2>Reserve your One.</h2>
+      <p class="price">Estimated price <strong>$899</strong> <small>USD · concept pricing</small></p>
+      <form id="reserve">
+        <label>Your name<input name="name" autocomplete="name" required placeholder="Full name"></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label>Finish<select name="finish"><option>Twilight violet</option><option>Lunar silver</option><option>Deep teal</option></select></label>
+        <label>Storage<select name="storage"><option>256 GB</option><option>512 GB</option></select></label>
+        <button class="button" type="submit">Reserve demo unit ↗</button>
+        <p id="confirmation" role="status">Concept demo only. No payment or order is processed.</p>
+      </form>
+    </section>  </main>
+  <footer>VEYRA ONE <a href="#home">Back to top ↑</a></footer>
+  <dialog id="viewer">
+    <div class="viewer-head"><strong>Veyra One / 3D studio</strong><button id="close3d" aria-label="Close 3D viewer">✕</button></div>
+    <div class="viewport" tabindex="0" aria-label="Drag or use arrow keys to rotate the 3D phone"></div>
+    <div class="viewer-foot">
+      <span>Drag to rotate · Scroll to zoom</span>
+      <div class="studio-controls" aria-label="Studio controls">
+        <button type="button" data-view="back">Back</button>
+        <button type="button" data-view="front">Front</button>
+        <button type="button" data-view="edge">Edge</button>
+        <button type="button" data-zoom="-0.15" aria-label="Zoom out">−</button>
+        <button type="button" data-zoom="0.15" aria-label="Zoom in">+</button>
+        <button id="reset3d">Reset</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

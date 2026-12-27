@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 590">
+<defs>
+ <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#f4e6ff"/><stop offset=".23" stop-color="#8876a7"/><stop offset=".55" stop-color="#30263d"/><stop offset=".8" stop-color="#c6b4e0"/><stop offset="1" stop-color="#514563"/></linearGradient>
+ <linearGradient id="back" x2=".9" y2="1"><stop stop-color="#b9a5db"/><stop offset=".32" stop-color="#8166aa"/><stop offset=".65" stop-color="#493763"/><stop offset="1" stop-color="#211a30"/></linearGradient>
+ <radialGradient id="glass"><stop stop-color="#403b83"/><stop offset=".28" stop-color="#15182c"/><stop offset=".55" stop-color="#22283e"/><stop offset=".8" stop-color="#080b15"/><stop offset="1" stop-color="#333344"/></radialGradient>
+ <linearGradient id="shine" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".25"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/></filter>
+ <clipPath id="body"><rect x="21" y="12" width="272" height="560" rx="39"/></clipPath>
+ <g id="lens"><circle r="31" fill="#30283e" stroke="#d2bde8" stroke-width="2"/><circle r="27" fill="#151321" stroke="#645675" stroke-width="2"/><circle r="22" fill="url(#glass)"/><circle r="12" fill="none" stroke="#48486c" stroke-width="1.5"/><ellipse cx="-7" cy="-9" rx="7" ry="3" fill="#b9b1ff" opacity=".65" transform="rotate(-30)"/></g>
+</defs>
+<rect x="13" y="15" width="288" height="570" rx="44" fill="#30283b"/>
+<rect x="15" y="8" width="282" height="572" rx="44" fill="url(#edge)"/>
+<rect x="21" y="12" width="272" height="560" rx="39" fill="url(#back)" stroke="#c6b6dc" stroke-width="1.5"/>
+<g clip-path="url(#body)">
+ <path d="M10 445 Q160 370 310 170 L310 300 Q160 490 10 535Z" fill="#d5baff" opacity=".12"/>
+ <path d="M-20 462 Q150 398 320 186 M-20 478 Q150 410 320 200 M-20 495 Q150 425 320 215" fill="none" stroke="#e6d2ff" opacity=".15"/>
+ <rect x="21" y="12" width="272" height="560" filter="url(#grain)" opacity=".055"/>
+ <path d="M21 12 H293 L21 360Z" fill="url(#shine)"/>
+</g>
+<rect x="36" y="31" width="173" height="162" rx="35" fill="#58466e" stroke="#c4aede" stroke-width="2"/>
+<rect x="40" y="34" width="165" height="154" rx="31" fill="url(#back)"/>
+<use href="#lens" x="79" y="76"/><use href="#lens" x="79" y="147"/><use href="#lens" x="151" y="111"/>
+<circle cx="155" cy="58" r="10" fill="#e2d4bf" stroke="#91829c" stroke-width="3"/>
+<circle cx="157" cy="161" r="5" fill="#282336"/>
+<path d="M298 119 v70 M298 208 v40" stroke="#b0a1c2" stroke-width="4" stroke-linecap="round"/>
+<g fill="#e1d4f4" opacity=".8" transform="translate(157 454)"><path d="M0 -15 L14 11 H7 L0 -3 L-7 11 H-14Z"/><text text-anchor="middle" y="32" font-family="sans-serif" font-size="10" letter-spacing="3">VEYRA</text></g>
+</svg>
